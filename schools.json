@@ -1,0 +1,27 @@
+[
+  {
+    "id": "10",
+    "host": "bell10.yunin.pro",
+    "timezone": "Asia/Irkutsk"
+  },
+  {
+    "id": "6",
+    "host": "bell6.yunin.pro",
+    "timezone": "Asia/Irkutsk"
+  },
+  {
+    "id": "2",
+    "host": "bell2.yunin.pro",
+    "timezone": "Asia/Irkutsk"
+  },
+  {
+    "id": "168",
+    "host": "bell168.yunin.pro",
+    "timezone": "Asia/Irkutsk"
+  },
+  {
+    "id": "1",
+    "host": "bell1.yunin.pro",
+    "timezone": "Asia/Irkutsk"
+  }
+]
